@@ -1,0 +1,3 @@
+*.bsp
+*.ics
+__pycache__/
